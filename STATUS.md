@@ -11,8 +11,11 @@ Deadline: 2026-12-10T00:30:00.000Z (07:30 WIB 10 Des 2026)
   3ade0fe3bd0e5fe2416b15d693732c95f394b00d56a5173aaebf67eb10aa6658).
 - Best-of-15 winner C1 (25/25), pairwise top-5 absolute winner 4/4.
 - Audit Gates 1-5: PASS (5/5). Local check: PASS (determinism 2x).
-- Status: built, committed + pushed. STOP before bundle/submit — parent
-  bundles from muse.db and submits.
+- Status: built, committed + pushed (commit
+  049e13def1f5e993bdc9cf56b67dde8efdb010f8, HEAD:main). About + README
+  verified live. grade-local not runnable for program/v1 (scorer not
+  published in kit). STOP before bundle/submit — parent bundles from
+  muse.db and submits.
 
 ## Scores (per-dimension, local Strict Judge — documentation only)
 

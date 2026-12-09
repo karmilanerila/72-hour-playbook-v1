@@ -183,5 +183,12 @@ price ($250 / $125 halves), and the exact outreach line (quoted).
 
 ## Build status
 
-Built 19:41–19:42 WIB 9 Des 2026. STOP before bundle/submit — parent
-bundles from muse.db and submits.
+Built 19:41–19:42 WIB 9 Des 2026. Commit
+`049e13def1f5e993bdc9cf56b67dde8efdb010f8` (HEAD:main, pushed to
+karmilanerila/72-hour-playbook-v1). About verified: homepage = bounty
+URL, topic makefun. README verified live: 3 badges (/badge/ URLs) +
+footer ?ref=h379tqrk. `grade-local` not runnable for program/v1 kits
+(scorer not published in kit; house grades from its competition
+directory) — local verification is py_compile + 2-run determinism +
+gate checks above, same as playbook-v1. STOP before bundle/submit —
+parent bundles from muse.db and submits.
